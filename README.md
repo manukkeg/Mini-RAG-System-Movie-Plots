@@ -25,7 +25,8 @@ pip install -r requirements.txt
    - HF_TOKEN=your_huggingface_token_here
 
 ## Usage
-Run the program:
+Run the program
 ```bash
 python main.py
 ```
+
